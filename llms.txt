@@ -75,6 +75,7 @@ Open-source BIM and CAD software: Building Information Modeling, IFC interoperab
 - [IfcOpenShell](https://ifcopenshell.org): Open source IFC library and geometry engine powering BIM interoperability tools. (License: LGPL-3.0; Language: C++; Source: https://github.com/IfcOpenShell/IfcOpenShell)
 - [That Open Engine](https://thatopen.github.io/engine_web-ifc/demo): Fast IFC parsing and geometry engine for reading and writing BIM models in JavaScript and WebAssembly. (License: MPL-2.0; Language: TypeScript; Source: https://github.com/ThatOpen/engine_web-ifc)
 - [Speckle](https://speckle.systems): Collaborative data hub for AEC: exchange 3D models and BIM data between design tools in real time. (License: Apache-2.0; Language: TypeScript; Source: https://github.com/specklesystems/speckle-server)
+- [Vynoriq PlanMark](https://vynoriq.com/tools/planmark/): Browser-based PDF markup for construction drawings with clouds, stamps, take-off at sheet scale and revision compare. (License: MIT; Language: TypeScript; Source: https://github.com/vynoriq/free-tools)
 
 ## GIS & Geospatial
 
