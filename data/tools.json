@@ -458,5 +458,15 @@
     "license": "MIT",
     "added": "2026-10-10",
     "language": "Python"
+  },
+  {
+    "name": "Vynoriq PlanMark",
+    "repo": "vynoriq/free-tools",
+    "homepage": "https://vynoriq.com/tools/planmark/",
+    "category": "bim-cad",
+    "description": "Browser-based PDF markup for construction drawings with clouds, stamps, take-off at sheet scale and revision compare.",
+    "license": "MIT",
+    "added": "2026-12-01",
+    "language": "TypeScript"
   }
 ]
