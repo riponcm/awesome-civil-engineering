@@ -510,6 +510,7 @@ Open one pull request adding one entry to `data/tools.json`, following [CONTRIBU
 
 ## Related Lists
 
+- [Awesome AECO](https://github.com/awesome-aeco/Awesome-AECO) — open-source tools for architecture, engineering, construction and operations, including BIM, IFC and CAD.
 - [Awesome Geospatial](https://github.com/sacridini/Awesome-Geospatial) — a broad catalog of geospatial analysis tools and libraries.
 - [Awesome GIS](https://github.com/sshuair/awesome-gis) — GIS software, data, and learning resources.
 - [Awesome Open Geoscience](https://github.com/softwareunderground/awesome-open-geoscience) — open-source tools across the wider geoscience community.

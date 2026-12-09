@@ -398,6 +398,8 @@ def build():
 
     parts.append("## Related Lists\n")
     parts.append(
+        "- [Awesome AECO](https://github.com/awesome-aeco/Awesome-AECO) — open-source tools for "
+        "architecture, engineering, construction and operations, including BIM, IFC and CAD.\n"
         "- [Awesome Geospatial](https://github.com/sacridini/Awesome-Geospatial) — a broad "
         "catalog of geospatial analysis tools and libraries.\n"
         "- [Awesome GIS](https://github.com/sshuair/awesome-gis) — GIS software, data, and "
