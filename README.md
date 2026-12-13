@@ -305,6 +305,15 @@ Open-source hydraulic and hydrology software for stormwater management, sewer sy
 <img src="assets/headers/bim-cad.svg" alt="BIM & CAD — open-source tools" width="100%">
 
 Open-source BIM and CAD software: Building Information Modeling, IFC interoperability, and parametric 3D modeling for architecture, engineering, and construction (AEC).
+<tr>
+<td width="25%" valign="top">
+<a href="https://github.com/serhanapak/pafta_araci"><b>Structural CAD Analyzer (SCA)</b></a><br>
+<sub><b>BIM / CAD</b></sub><br><br>
+<sub>Flags column, wall, beam and grid candidates in DWG/DXF plans and can save separate outputs without overwriting source drawings.</sub><br><br>
+<img src="https://img.shields.io/badge/-Python-24292f?style=flat-square" alt="Written in Python">
+<img src="https://img.shields.io/github/stars/serhanapak/pafta_araci?style=flat-square&amp;label=%E2%98%85&amp;color=ffd54f&amp;labelColor=24292f" alt="GitHub stars for serhanapak/pafta_araci">
+</td>
+</tr>
 
 <table>
 <tr>

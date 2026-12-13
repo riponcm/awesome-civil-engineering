@@ -468,5 +468,14 @@
     "license": "GPL-3.0",
     "language": "TypeScript",
     "added": "2026-11-26"
+  },  {
+    "name": "Structural CAD Analyzer (SCA)",
+    "repo": "serhanapak/pafta_araci",
+    "homepage": "https://github.com/serhanapak/pafta_araci",
+    "category": "bim-cad",
+    "description": "Flags column, wall, beam and grid candidates in DWG/DXF plans and can save separate outputs without overwriting source drawings.",
+    "license": "MIT",
+    "language": "Python",
+    "added": "2026-12-13"
   }
 ]
