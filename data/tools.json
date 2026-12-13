@@ -473,7 +473,7 @@
     "repo": "serhanapak/pafta_araci",
     "homepage": "https://github.com/serhanapak/pafta_araci",
     "category": "bim-cad",
-    "description": "Read-only tool that flags candidate columns, walls, beams, and grid axes in structural DWG/DXF floor plans.",
+    "description": "Flags column, wall, beam and grid candidates in DWG/DXF plans and can save separate outputs without overwriting source drawings.",
     "license": "MIT",
     "language": "Python",
     "added": "2026-12-13"
