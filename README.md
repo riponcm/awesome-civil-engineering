@@ -337,6 +337,15 @@ Open-source BIM and CAD software: Building Information Modeling, IFC interoperab
 <img src="https://img.shields.io/github/stars/specklesystems/speckle-server?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for specklesystems/speckle-server">
 </td>
 </tr>
+<tr>
+<td width="25%" valign="top">
+<a href="https://github.com/flatlogic/cadground"><b>CADground</b></a><br>
+<sub><b>BIM / CAD</b></sub><br><br>
+<sub>AI agents inspect real-world 3D scans, take measurements and reconstruct editable CAD geometry.</sub><br><br>
+<img src="https://img.shields.io/badge/-TypeScript-24292f?style=flat-square" alt="Written in TypeScript">
+<img src="https://img.shields.io/github/stars/flatlogic/cadground?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for flatlogic/cadground">
+</td>
+</tr>
 </table>
 
 <a id="gis-geospatial"></a>

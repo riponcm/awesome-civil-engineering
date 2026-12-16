@@ -360,6 +360,16 @@
     "added": "2026-07-31"
   },
   {
+    "name": "CADground",
+    "repo": "flatlogic/cadground",
+    "homepage": "https://github.com/flatlogic/cadground",
+    "category": "bim-cad",
+    "description": "AI agents inspect real-world 3D scans, take measurements and reconstruct editable CAD geometry.",
+    "license": "GPL-3.0-only",
+    "added": "2026-12-16",
+    "language": "TypeScript"
+  },
+  {
     "name": "GeoLibre",
     "repo": "opengeos/GeoLibre",
     "homepage": "https://geolibre.app",
