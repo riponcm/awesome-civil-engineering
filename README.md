@@ -108,6 +108,13 @@ Open-source structural analysis software: finite element analysis (FEA) framewor
 <img src="https://img.shields.io/badge/-TypeScript-24292f?style=flat-square" alt="Written in TypeScript">
 <img src="https://img.shields.io/github/stars/janvorisek/edubeam?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for janvorisek/edubeam">
 </td>
+<td width="25%" valign="top">
+<a href="https://homeauraconstruction.github.io/civilcalc-india/"><b>CivilCalc India</b></a><br>
+<sub><b>STRUCTURAL</b></sub><br><br>
+<sub>Offline tool for bar bending schedules, stirrup cutting lengths and steel quantities from specified centreline dimensions.</sub><br><br>
+<img src="https://img.shields.io/badge/-TypeScript-24292f?style=flat-square" alt="Written in TypeScript">
+<img src="https://img.shields.io/github/stars/homeauraconstruction/civilcalc-india?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for homeauraconstruction/civilcalc-india">
+</td>
 </tr>
 </table>
 
