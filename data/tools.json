@@ -471,8 +471,8 @@
   },
   {
     "name": "CivilCalc India",
-    "repo": "pky916575-afk/civilcalc-india",
-    "homepage": "https://pky916575-afk.github.io/civilcalc-india/",
+    "repo": "homeauraconstruction/civilcalc-india",
+    "homepage": "https://homeauraconstruction.github.io/civilcalc-india/",
     "category": "structural-engineering",
     "description": "Offline tool for bar bending schedules, stirrup cutting lengths and steel quantities from specified centreline dimensions.",
     "license": "MIT",
