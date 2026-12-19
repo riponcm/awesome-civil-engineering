@@ -468,5 +468,15 @@
     "license": "GPL-3.0",
     "language": "TypeScript",
     "added": "2026-11-26"
+  },
+  {
+    "name": "CivilCalc India",
+    "repo": "pky916575-afk/civilcalc-india",
+    "homepage": "https://pky916575-afk.github.io/civilcalc-india/",
+    "category": "structural-engineering",
+    "description": "Offline tool for bar bending schedules, stirrup cutting lengths and steel quantities from specified centreline dimensions.",
+    "license": "MIT",
+    "language": "TypeScript",
+    "added": "2026-12-19"
   }
 ]
