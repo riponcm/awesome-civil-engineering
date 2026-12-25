@@ -108,6 +108,13 @@ Open-source structural analysis software: finite element analysis (FEA) framewor
 <img src="https://img.shields.io/badge/-TypeScript-24292f?style=flat-square" alt="Written in TypeScript">
 <img src="https://img.shields.io/github/stars/janvorisek/edubeam?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for janvorisek/edubeam">
 </td>
+<td width="25%" valign="top">
+<a href="https://ultratechai.github.io/steel-weight-calculator/"><b>Steel Weight Calculator</b></a><br>
+<sub><b>STRUCTURAL</b></sub><br><br>
+<sub>Browser calculator for structural steel weights: IPE, HEA, HEB, UPN sections, plates and flat bars, with total tonnage and CSV export.</sub><br><br>
+<img src="https://img.shields.io/badge/-HTML-24292f?style=flat-square" alt="Written in HTML">
+<img src="https://img.shields.io/github/stars/ultratechai/steel-weight-calculator?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for ultratechai/steel-weight-calculator">
+</td>
 </tr>
 </table>
 
