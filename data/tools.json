@@ -468,5 +468,15 @@
     "license": "GPL-3.0",
     "language": "TypeScript",
     "added": "2026-11-26"
+  },
+  {
+    "name": "structural-model-checks",
+    "repo": "sharifpr-ir/structural-model-checks",
+    "homepage": "https://github.com/sharifpr-ir/structural-model-checks",
+    "category": "structural-engineering",
+    "description": "Twelve test structures with 23 exact values for checking structural models, plus a 2D frame solver in Python and MATLAB.",
+    "license": "MIT",
+    "language": "Python",
+    "added": "2026-12-25"
   }
 ]
