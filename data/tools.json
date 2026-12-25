@@ -468,5 +468,15 @@
     "license": "GPL-3.0",
     "language": "TypeScript",
     "added": "2026-11-26"
+  },
+  {
+    "name": "Steel Weight Calculator",
+    "repo": "ultratechai/steel-weight-calculator",
+    "homepage": "https://ultratechai.github.io/steel-weight-calculator/",
+    "category": "structural-engineering",
+    "description": "Browser calculator for structural steel weights: IPE, HEA, HEB, UPN sections, plates and flat bars, with total tonnage and CSV export.",
+    "license": "MIT",
+    "added": "2026-12-25",
+    "language": "HTML"
   }
 ]
