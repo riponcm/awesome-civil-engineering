@@ -108,6 +108,13 @@ Open-source structural analysis software: finite element analysis (FEA) framewor
 <img src="https://img.shields.io/badge/-TypeScript-24292f?style=flat-square" alt="Written in TypeScript">
 <img src="https://img.shields.io/github/stars/janvorisek/edubeam?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for janvorisek/edubeam">
 </td>
+<td width="25%" valign="top">
+<a href="https://github.com/sharifpr-ir/structural-model-checks"><b>structural-model-checks</b></a><br>
+<sub><b>STRUCTURAL</b></sub><br><br>
+<sub>Twelve test structures with 23 exact values for checking structural models, plus a 2D frame solver in Python and MATLAB.</sub><br><br>
+<img src="https://img.shields.io/badge/-Python-24292f?style=flat-square" alt="Written in Python">
+<img src="https://img.shields.io/github/stars/sharifpr-ir/structural-model-checks?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for sharifpr-ir/structural-model-checks">
+</td>
 </tr>
 </table>
 
