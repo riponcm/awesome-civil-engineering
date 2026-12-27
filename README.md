@@ -108,6 +108,13 @@ Open-source structural analysis software: finite element analysis (FEA) framewor
 <img src="https://img.shields.io/badge/-TypeScript-24292f?style=flat-square" alt="Written in TypeScript">
 <img src="https://img.shields.io/github/stars/janvorisek/edubeam?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for janvorisek/edubeam">
 </td>
+<td width="25%" valign="top">
+<a href="https://calcbasis.com"><b>CalcBasis</b></a><br>
+<sub><b>STRUCTURAL</b></sub><br><br>
+<sub>Python engineering calculation engine and MCP server for structural steel and loads, with unit checks and cited standards.</sub><br><br>
+<img src="https://img.shields.io/badge/-Python-24292f?style=flat-square" alt="Written in Python">
+<img src="https://img.shields.io/github/stars/CalcBasis/calcbasis?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for CalcBasis/calcbasis">
+</td>
 </tr>
 </table>
 
