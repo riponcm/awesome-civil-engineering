@@ -72,6 +72,13 @@ Open-source structural analysis software: finite element analysis (FEA) framewor
 <img src="https://img.shields.io/github/stars/xcfem/xc?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for xcfem/xc">
 </td>
 <td width="25%" valign="top">
+<a href="https://www.edubeam.app"><b>EduBeam</b></a><br>
+<sub><b>STRUCTURAL</b></sub><br><br>
+<sub>Browser app for 2D beams, frames and trusses: reactions, axial, shear and moment diagrams and deflections, in 22 languages.</sub><br><br>
+<img src="https://img.shields.io/badge/-TypeScript-24292f?style=flat-square" alt="Written in TypeScript">
+<img src="https://img.shields.io/github/stars/janvorisek/edubeam?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for janvorisek/edubeam">
+</td>
+<td width="25%" valign="top">
 <a href="https://github.com/haoming-luo/agentfem"><b>AgentFEM</b></a><br>
 <sub><b>STRUCTURAL</b></sub><br><br>
 <sub>Python finite-element platform for structural and thermal studies, with editable models, command-line runs and result verification.</sub><br><br>
@@ -85,6 +92,8 @@ Open-source structural analysis software: finite element analysis (FEA) framewor
 <img src="https://img.shields.io/badge/-Python-24292f?style=flat-square" alt="Written in Python">
 <img src="https://img.shields.io/github/stars/cmccomb/TrussMe?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for cmccomb/TrussMe">
 </td>
+</tr>
+<tr>
 <td width="25%" valign="top">
 <a href="https://docs.rs/trussx"><b>trussx</b></a><br>
 <sub><b>STRUCTURAL</b></sub><br><br>
@@ -92,21 +101,12 @@ Open-source structural analysis software: finite element analysis (FEA) framewor
 <img src="https://img.shields.io/badge/-Rust-24292f?style=flat-square" alt="Written in Rust">
 <img src="https://img.shields.io/github/stars/cmccomb/trussx?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for cmccomb/trussx">
 </td>
-</tr>
-<tr>
 <td width="25%" valign="top">
 <a href="https://rebarcount.com"><b>rebar-data</b></a><br>
 <sub><b>STRUCTURAL</b></sub><br><br>
 <sub>Nominal rebar sizes, weights and cross-sectional areas as CSV, plus a CLI estimator for rectangular rebar grids.</sub><br><br>
 <img src="https://img.shields.io/badge/-Python-24292f?style=flat-square" alt="Written in Python">
 <img src="https://img.shields.io/github/stars/rebarcount/rebar-data?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for rebarcount/rebar-data">
-</td>
-<td width="25%" valign="top">
-<a href="https://www.edubeam.app"><b>EduBeam</b></a><br>
-<sub><b>STRUCTURAL</b></sub><br><br>
-<sub>Browser app for 2D beams, frames and trusses: reactions, axial, shear and moment diagrams and deflections, in 22 languages.</sub><br><br>
-<img src="https://img.shields.io/badge/-TypeScript-24292f?style=flat-square" alt="Written in TypeScript">
-<img src="https://img.shields.io/github/stars/janvorisek/edubeam?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for janvorisek/edubeam">
 </td>
 </tr>
 </table>
@@ -278,18 +278,18 @@ Open-source hydraulic and hydrology software for stormwater management, sewer sy
 <img src="https://img.shields.io/github/stars/OpenWaterAnalytics/EPANET?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for OpenWaterAnalytics/EPANET">
 </td>
 <td width="25%" valign="top">
-<a href="https://www.pyswmm.org"><b>PySWMM</b></a><br>
-<sub><b>HYDRAULICS</b></sub><br><br>
-<sub>Python interface to EPA SWMM: step through stormwater simulations and control hydraulic elements in real time.</sub><br><br>
-<img src="https://img.shields.io/badge/-Python-24292f?style=flat-square" alt="Written in Python">
-<img src="https://img.shields.io/github/stars/pyswmm/pyswmm?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for pyswmm/pyswmm">
-</td>
-<td width="25%" valign="top">
 <a href="https://www.epa.gov/water-research/storm-water-management-model-swmm"><b>EPA SWMM</b></a><br>
 <sub><b>HYDRAULICS</b></sub><br><br>
 <sub>Dynamic hydrology-hydraulic water quality simulation model for stormwater, wastewater, and combined sewer systems.</sub><br><br>
 <img src="https://img.shields.io/badge/-C-24292f?style=flat-square" alt="Written in C">
 <img src="https://img.shields.io/github/stars/USEPA/Stormwater-Management-Model?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for USEPA/Stormwater-Management-Model">
+</td>
+<td width="25%" valign="top">
+<a href="https://www.pyswmm.org"><b>PySWMM</b></a><br>
+<sub><b>HYDRAULICS</b></sub><br><br>
+<sub>Python interface to EPA SWMM: step through stormwater simulations and control hydraulic elements in real time.</sub><br><br>
+<img src="https://img.shields.io/badge/-Python-24292f?style=flat-square" alt="Written in Python">
+<img src="https://img.shields.io/github/stars/pyswmm/pyswmm?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for pyswmm/pyswmm">
 </td>
 <td width="25%" valign="top">
 <a href="https://anuga.anu.edu.au"><b>ANUGA</b></a><br>
@@ -323,18 +323,34 @@ Open-source BIM and CAD software: Building Information Modeling, IFC interoperab
 <img src="https://img.shields.io/github/stars/IfcOpenShell/IfcOpenShell?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for IfcOpenShell/IfcOpenShell">
 </td>
 <td width="25%" valign="top">
+<a href="https://openconstructionerp.com"><b>OpenConstructionERP</b></a><br>
+<sub><b>BIM / CAD</b></sub><br><br>
+<sub>Self-hosted construction ERP for bills of quantities, takeoff, cost estimating and tendering.</sub><br><br>
+<img src="https://img.shields.io/badge/-Python-24292f?style=flat-square" alt="Written in Python">
+<img src="https://img.shields.io/github/stars/datadrivenconstruction/OpenConstructionERP?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for datadrivenconstruction/OpenConstructionERP">
+</td>
+<td width="25%" valign="top">
 <a href="https://thatopen.github.io/engine_web-ifc/demo"><b>That Open Engine</b></a><br>
 <sub><b>BIM / CAD</b></sub><br><br>
 <sub>Fast IFC parsing and geometry engine for reading and writing BIM models in JavaScript and WebAssembly.</sub><br><br>
 <img src="https://img.shields.io/badge/-TypeScript-24292f?style=flat-square" alt="Written in TypeScript">
 <img src="https://img.shields.io/github/stars/ThatOpen/engine_web-ifc?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for ThatOpen/engine_web-ifc">
 </td>
+</tr>
+<tr>
 <td width="25%" valign="top">
 <a href="https://speckle.systems"><b>Speckle</b></a><br>
 <sub><b>BIM / CAD</b></sub><br><br>
 <sub>Collaborative data hub for AEC: exchange 3D models and BIM data between design tools in real time.</sub><br><br>
 <img src="https://img.shields.io/badge/-TypeScript-24292f?style=flat-square" alt="Written in TypeScript">
 <img src="https://img.shields.io/github/stars/specklesystems/speckle-server?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for specklesystems/speckle-server">
+</td>
+<td width="25%" valign="top">
+<a href="https://openconstructiondesign.com"><b>OpenConstructionDesign</b></a><br>
+<sub><b>BIM / CAD</b></sub><br><br>
+<sub>CAD-BIM editor for buildings that reads and writes IFC, for Windows, macOS and Linux.</sub><br><br>
+<img src="https://img.shields.io/badge/-Rust-24292f?style=flat-square" alt="Written in Rust">
+<img src="https://img.shields.io/github/stars/datadrivenconstruction/OpenConstructionDesign?style=flat-square&label=%E2%98%85&color=ffd54f&labelColor=24292f" alt="GitHub stars for datadrivenconstruction/OpenConstructionDesign">
 </td>
 </tr>
 </table>

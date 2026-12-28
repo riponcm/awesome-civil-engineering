@@ -468,5 +468,25 @@
     "license": "GPL-3.0",
     "language": "TypeScript",
     "added": "2026-11-26"
+  },
+  {
+    "name": "OpenConstructionDesign",
+    "repo": "datadrivenconstruction/OpenConstructionDesign",
+    "homepage": "https://openconstructiondesign.com",
+    "category": "bim-cad",
+    "description": "CAD-BIM editor for buildings that reads and writes IFC, for Windows, macOS and Linux.",
+    "license": "AGPL-3.0",
+    "language": "Rust",
+    "added": "2026-12-28"
+  },
+  {
+    "name": "OpenConstructionERP",
+    "repo": "datadrivenconstruction/OpenConstructionERP",
+    "homepage": "https://openconstructionerp.com",
+    "category": "bim-cad",
+    "description": "Self-hosted construction ERP for bills of quantities, takeoff, cost estimating and tendering.",
+    "license": "AGPL-3.0",
+    "language": "Python",
+    "added": "2026-12-28"
   }
 ]

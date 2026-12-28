@@ -17,11 +17,11 @@ Open-source structural analysis software: finite element analysis (FEA) framewor
 - [sectionproperties](https://sectionproperties.rtfd.io): Analysis of arbitrary structural cross-sections in Python: section properties, warping, and stress computation. (License: MIT; Language: Python; Source: https://github.com/robbievanleeuwen/section-properties)
 - [anaStruct](https://anastruct.readthedocs.io): Analyse 2D frames and trusses for slender structures: bending moments, shear, axial forces, and displacements. (License: LGPL-3.0; Language: Python; Source: https://github.com/anastruct/anaStruct)
 - [XC](http://www.xcengineering.xyz/html_files/software.html): Open-source finite element analysis program oriented to civil and structural engineering problems. (License: GPL-3.0; Language: C++; Source: https://github.com/xcfem/xc)
+- [EduBeam](https://www.edubeam.app): Browser app for 2D beams, frames and trusses: reactions, axial, shear and moment diagrams and deflections, in 22 languages. (License: GPL-3.0; Language: TypeScript; Source: https://github.com/janvorisek/edubeam)
 - [AgentFEM](https://github.com/haoming-luo/agentfem): Python finite-element platform for structural and thermal studies, with editable models, command-line runs and result verification. (License: Apache-2.0; Language: Python; Source: https://github.com/haoming-luo/agentfem)
 - [TrussMe](https://github.com/cmccomb/TrussMe): Python library for analyzing and optimizing truss structures, including loads, reactions, member safety factors, and mass. (License: MIT; Language: Python; Source: https://github.com/cmccomb/TrussMe)
 - [trussx](https://docs.rs/trussx): Rust library for designing and analyzing truss structures, including loads, stresses, buckling, and safety factors. (License: MIT; Language: Rust; Source: https://github.com/cmccomb/trussx)
 - [rebar-data](https://rebarcount.com): Nominal rebar sizes, weights and cross-sectional areas as CSV, plus a CLI estimator for rectangular rebar grids. (License: MIT; Language: Python; Source: https://github.com/rebarcount/rebar-data)
-- [EduBeam](https://www.edubeam.app): Browser app for 2D beams, frames and trusses: reactions, axial, shear and moment diagrams and deflections, in 22 languages. (License: GPL-3.0; Language: TypeScript; Source: https://github.com/janvorisek/edubeam)
 
 ## Geotechnical Engineering
 
@@ -64,8 +64,8 @@ Open-source environmental engineering tools for water quality modeling and infra
 Open-source hydraulic and hydrology software for stormwater management, sewer systems, and water resources engineering.
 
 - [EPANET](https://www.epa.gov/water-research/epanet): Hydraulic and water quality solver for pressurized drinking-water distribution networks (community repository). (License: MIT; Language: C; Source: https://github.com/OpenWaterAnalytics/EPANET)
-- [PySWMM](https://www.pyswmm.org): Python interface to EPA SWMM: step through stormwater simulations and control hydraulic elements in real time. (License: BSD-2-Clause; Language: Python; Source: https://github.com/pyswmm/pyswmm)
 - [EPA SWMM](https://www.epa.gov/water-research/storm-water-management-model-swmm): Dynamic hydrology-hydraulic water quality simulation model for stormwater, wastewater, and combined sewer systems. (License: Public Domain; Language: C; Source: https://github.com/USEPA/Stormwater-Management-Model)
+- [PySWMM](https://www.pyswmm.org): Python interface to EPA SWMM: step through stormwater simulations and control hydraulic elements in real time. (License: BSD-2-Clause; Language: Python; Source: https://github.com/pyswmm/pyswmm)
 - [ANUGA](https://anuga.anu.edu.au): Hydrodynamic modeling of floods, storm surges, and tsunamis using the shallow water wave equation. (License: Apache-2.0; Language: Python; Source: https://github.com/anuga-community/anuga_core)
 
 ## BIM & CAD
@@ -74,8 +74,10 @@ Open-source BIM and CAD software: Building Information Modeling, IFC interoperab
 
 - [FreeCAD](https://www.freecad.org): Free and open-source multiplatform 3D parametric modeler, widely used for mechanical and architectural design. (License: LGPL-2.1; Language: C++; Source: https://github.com/FreeCAD/FreeCAD)
 - [IfcOpenShell](https://ifcopenshell.org): Open source IFC library and geometry engine powering BIM interoperability tools. (License: LGPL-3.0; Language: C++; Source: https://github.com/IfcOpenShell/IfcOpenShell)
+- [OpenConstructionERP](https://openconstructionerp.com): Self-hosted construction ERP for bills of quantities, takeoff, cost estimating and tendering. (License: AGPL-3.0; Language: Python; Source: https://github.com/datadrivenconstruction/OpenConstructionERP)
 - [That Open Engine](https://thatopen.github.io/engine_web-ifc/demo): Fast IFC parsing and geometry engine for reading and writing BIM models in JavaScript and WebAssembly. (License: MPL-2.0; Language: TypeScript; Source: https://github.com/ThatOpen/engine_web-ifc)
 - [Speckle](https://speckle.systems): Collaborative data hub for AEC: exchange 3D models and BIM data between design tools in real time. (License: Apache-2.0; Language: TypeScript; Source: https://github.com/specklesystems/speckle-server)
+- [OpenConstructionDesign](https://openconstructiondesign.com): CAD-BIM editor for buildings that reads and writes IFC, for Windows, macOS and Linux. (License: AGPL-3.0; Language: Rust; Source: https://github.com/datadrivenconstruction/OpenConstructionDesign)
 
 ## GIS & Geospatial
 
