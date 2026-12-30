@@ -468,5 +468,15 @@
     "license": "GPL-3.0",
     "language": "TypeScript",
     "added": "2026-11-26"
+  },
+  {
+    "name": "CalcBasis",
+    "repo": "CalcBasis/calcbasis",
+    "homepage": "https://calcbasis.com",
+    "category": "structural-engineering",
+    "description": "Python engineering calculation engine and MCP server for steel and concrete structures, foundations and loads, with unit checks and cited sources.",
+    "license": "AGPL-3.0",
+    "language": "Python",
+    "added": "2026-12-26"
   }
 ]
